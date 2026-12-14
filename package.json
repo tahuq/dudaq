@@ -1,0 +1,5 @@
+{
+  "name": "dudaq",
+  "version": "0.1.0",
+  "description": "Type case checks for media types (typescript, single file, no dependencies)"
+}
